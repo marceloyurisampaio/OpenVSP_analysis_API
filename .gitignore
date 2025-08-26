@@ -1,0 +1,12 @@
+*.adb
+
+# Artefatos pesados gerados
+*.adb
+*.csv
+*.fem
+*.vspaero
+*.polar
+*.lod
+*.group.1
+*.history
+*.adb.cases
